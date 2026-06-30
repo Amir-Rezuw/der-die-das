@@ -1,0 +1,82 @@
+@layer components {
+  .ui-page {
+    padding: 1.5rem 1rem;
+  }
+
+  @media (min-width: 40rem) {
+    .ui-page {
+      padding: 2rem 1.5rem;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .ui-page {
+      padding: 2.5rem 1.5rem;
+    }
+  }
+
+  .ui-card-header {
+    padding: 1.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .ui-card-body {
+    padding: 1.25rem;
+  }
+
+  .ui-card-footer {
+    padding: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  @media (min-width: 40rem) {
+    .ui-card-header,
+    .ui-card-body,
+    .ui-card-footer {
+      padding: 1.5rem 1.75rem;
+    }
+  }
+
+  .ui-field {
+    width: 100%;
+    min-width: 0;
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    color: white;
+    outline: none;
+    transition: background-color 200ms ease, border-color 200ms ease;
+  }
+
+  .ui-field::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+  }
+
+  .ui-field:focus {
+    border-color: rgba(196, 181, 253, 0.35);
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+
+  .ui-field-label {
+    display: grid;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .ui-form-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  @media (min-width: 40rem) {
+    .ui-form-footer {
+      padding-top: 1.5rem;
+    }
+  }
+}

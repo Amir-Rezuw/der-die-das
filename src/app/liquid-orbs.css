@@ -1,0 +1,95 @@
+@layer components {
+.liquid-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.liquid-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(56px);
+  opacity: 0.38;
+  will-change: transform;
+}
+
+.liquid-orb--purple {
+  top: -12rem;
+  left: 10%;
+  width: 42rem;
+  height: 14rem;
+  background: linear-gradient(105deg, rgba(124, 58, 237, 0.5), rgba(167, 139, 250, 0.2));
+  animation: aurora-drift-a 28s ease-in-out infinite;
+}
+
+.liquid-orb--mint {
+  right: 5%;
+  bottom: -8rem;
+  width: 38rem;
+  height: 12rem;
+  background: linear-gradient(255deg, rgba(94, 234, 212, 0.35), rgba(94, 234, 212, 0.08));
+  animation: aurora-drift-b 32s ease-in-out infinite;
+}
+
+.liquid-orb--gold {
+  top: 42%;
+  left: -8%;
+  width: 28rem;
+  height: 10rem;
+  background: linear-gradient(90deg, rgba(251, 191, 36, 0.18), transparent);
+  animation: aurora-drift-c 24s ease-in-out infinite;
+}
+
+.liquid-orb--rose {
+  top: 18%;
+  right: -6%;
+  width: 24rem;
+  height: 9rem;
+  background: linear-gradient(270deg, rgba(251, 113, 133, 0.16), transparent);
+  animation: aurora-drift-b 30s ease-in-out infinite reverse;
+}
+
+@keyframes aurora-drift-a {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(-2deg) scale(1);
+  }
+  33% {
+    transform: translate(2rem, 1.5rem) rotate(1deg) scale(1.05);
+  }
+  66% {
+    transform: translate(-1.5rem, 2.5rem) rotate(-1deg) scale(0.98);
+  }
+}
+
+@keyframes aurora-drift-b {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(1deg) scale(1);
+  }
+  40% {
+    transform: translate(-3rem, -2rem) rotate(-2deg) scale(1.04);
+  }
+  70% {
+    transform: translate(1.5rem, -1rem) rotate(1deg) scale(1.02);
+  }
+}
+
+@keyframes aurora-drift-c {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(2.5rem, -1.5rem) scale(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquid-orb {
+    animation: none;
+  }
+}
+}
